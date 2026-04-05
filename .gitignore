@@ -1,0 +1,30 @@
+# Віртуальне оточення та змінні середовища
+.venv/
+venv/
+env/
+.env
+
+# Тимчасові файли Python та кеш
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Pytest
+.pytest_cache/
+*.pytest_cache/
+
+# Звіти та результати Allure
+allure-results/
+allure_report/
+.allure-tmp/
+allure-report/
+
+# Файли конфігурації IDE (PyCharm, VS Code)
+.idea/
+.vscode/
+*.swp
+
+# Системні файли macOS / Windows
+.DS_Store
+Thumbs.db
