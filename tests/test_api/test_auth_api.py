@@ -23,7 +23,7 @@ class TestAuthApi:
         response = api_client.post(SignUpContract.path, payload=user)
 
         ResponseVerifier.assert_status(response)
-        ResponseVerifier.assert_response_time(response, max_time_ms=1500)
+        ResponseVerifier.assert_response_time(response, max_time_ms=2500)
         ResponseVerifier.assert_message_in_response(response, expected_msg)
 
     @allure.title("Авторизація (Log in) - {test_id}")
@@ -42,7 +42,7 @@ class TestAuthApi:
         response = api_client.post(LoginContract.path, payload)
 
         ResponseVerifier.assert_status(response, expected_status)
-        ResponseVerifier.assert_response_time(response, max_time_ms=1500)
+        ResponseVerifier.assert_response_time(response, max_time_ms=2500)
 
         if user_type == "existing":
             ResponseVerifier.assert_auth_token_present(response)

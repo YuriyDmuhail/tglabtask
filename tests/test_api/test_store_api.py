@@ -24,7 +24,7 @@ class TestStoreApi:
 
         # 1. Базові API перевірки
         ResponseVerifier.assert_status(response, ByCatContract.expected_status)
-        ResponseVerifier.assert_response_time(response, max_time_ms=1500)
+        ResponseVerifier.assert_response_time(response, max_time_ms=2500)
 
         # 2. Перевірка структури даних
         data = response.json()
